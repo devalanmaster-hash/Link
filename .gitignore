@@ -1,0 +1,5 @@
+# Build artifacts
+*.o
+*.exe
+maze_bench
+maze_bench_*

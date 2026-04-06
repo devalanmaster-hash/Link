@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build maze_bench",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "main.cpp",
+        "linkedlist.cpp",
+        "-o",
+        "maze_bench.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "Run maze_bench",
+      "type": "shell",
+      "command": "${workspaceFolder}/maze_bench.exe",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": "Build maze_bench",
+      "problemMatcher": []
+    }
+  ]
+}
